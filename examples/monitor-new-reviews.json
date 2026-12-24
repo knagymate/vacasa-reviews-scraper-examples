@@ -1,0 +1,21 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.vacasa.com/unit/1009651"
+    },
+    {
+      "url": "https://www.vacasa.com/unit/1009696"
+    },
+    {
+      "url": "https://www.vacasa.com/unit/1009670"
+    },
+    {
+      "url": "https://www.vacasa.com/unit/1012488"
+    },
+    {
+      "url": "https://www.vacasa.com/unit/1012376"
+    }
+  ],
+  "cutoffDate": "2026-09-01",
+  "maxReviewsPerHotel": 10
+}
